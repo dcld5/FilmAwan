@@ -63,3 +63,5 @@ On macOS or Linux:
 ## Attribution
 
 This project uses TMDB data and images. This product uses the TMDB API but is not endorsed or certified by TMDB. See [TMDB's terms of use](https://www.themoviedb.org/terms-of-use) for applicable requirements.
+
+And yes, AI wrote the readme and helped converting the old XML to Compose
